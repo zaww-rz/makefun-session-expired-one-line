@@ -1,16 +1,24 @@
-"""Your Session Has Expired: The One-Line Version That Hurts — one-line entry.
+"""The session-expired message nobody wants to read.
 
-The line is 104 characters, within the bounty's 199-character limit.
-Stdlib only, deterministic.
+One line, at most 199 characters. It twists the standard system
+notice into an accusation: the form claimed to autosave, the
+session died anyway, and the blank page is owed an explanation.
 """
 
-LINE = "Your session has expired; please log in again and tell the blank form why you trusted the word autosave."
+from pathlib import Path
+
+# The first half sounds like a real system notice; the second half
+# turns it back on the user who believed the autosave promise.
+NOTICE = "Your session has expired; please log in again and tell the blank form why you trusted the word autosave."
+
+DEST = Path("/output/entry.txt")
 
 
-def main():
-    print(LINE)
-    with open("/output/entry.txt", "w") as f:
-        f.write(LINE + "\n")
+def main() -> None:
+    """Print the notice and write it out with a trailing newline."""
+    print(NOTICE)
+    DEST.parent.mkdir(parents=True, exist_ok=True)
+    DEST.write_text(NOTICE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

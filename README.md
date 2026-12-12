@@ -1,21 +1,22 @@
-[![Competition](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e) [![Rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/zaww-rz/makefun-session-expired-one-line/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e) [![Reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/zaww-rz/makefun-session-expired-one-line/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+# Your Session Has Expired — The One Line
 
-# makefun-session-expired-one-line
+![Competition](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)
+![Rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/zaww-rz/makefun-session-expired-one-line/rank.svg)
+![Reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/zaww-rz/makefun-session-expired-one-line/reward.svg)
+
+Bounty: https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e
+
+## Entry
 
 > Your session has expired; please log in again and tell the blank form why you trusted the word autosave.
 
-The line is 104 characters, within the bounty's 199-character limit.
+A single line under the 199-character cap. It starts like a genuine system
+notice, then makes the user answer to the blank form for trusting autosave.
 
-The expired-session notice rewritten so the pain lands on the final word: the form is blank, and the only thing left to explain is why you trusted autosave.
-
-## How to run
+## Run
 
 ```bash
 python3 main.py
 ```
 
-`main.py` prints the line to stdout and writes it (one line, ending with a newline) to `/output/entry.txt`. Python standard library only — no network, no arguments, deterministic.
-
-## Bounty
-
-[Your Session Has Expired: The One-Line Version That Hurts — $10, winner-take-all](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+The script prints the line and saves it to `/output/entry.txt`.
